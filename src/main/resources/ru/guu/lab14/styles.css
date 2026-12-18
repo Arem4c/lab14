@@ -1,0 +1,48 @@
+.root {
+    -fx-font-family: "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+    -fx-background-color: linear-gradient(to bottom, #0b1220, #111c33);
+}
+
+.game-pane {
+    -fx-background-color: radial-gradient(center 50% 50%, radius 70%, #16233d, #0a1120);
+    -fx-border-color: #1e3a5f;
+    -fx-border-width: 2;
+}
+
+.circle {
+    -fx-fill: radial-gradient(center 35% 30%, radius 70%, #bae6fd, #38bdf8 55%, #0369a1);
+    -fx-effect: dropshadow(gaussian, rgba(56, 189, 248, 0.85), 26, 0.35, 0, 0);
+}
+
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20 8 20;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.button:pressed {
+    -fx-background-color: #1e40af;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.label {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 13px;
+}
+
+.label.status {
+    -fx-text-fill: #38bdf8;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
